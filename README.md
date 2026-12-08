@@ -7,6 +7,6 @@ Hi, I'm Oscar! I'm a Computer Science student who enjoys building software and s
 - 🏈 Watching sports
 - 💻 Building software projects
 
-**Languages:** C++, Python
+**Languages:** C++, Python, HTML, CSS, MIPS
 
 **Tools:** Git, CMake, SFML, Flask, SQLite, Django
